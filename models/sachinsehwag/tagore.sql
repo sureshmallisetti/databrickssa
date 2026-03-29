@@ -1,0 +1,1 @@
+select * from db_dev.db_sma.copy_of_movies
